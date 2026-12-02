@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Nina Reads</title>
+<meta name="theme-color" content="#0D0709">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Nina Reads">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<section id="shelf" class="view">
+  <header>
+    <h1 class="logo">Nina Reads <span>♡</span></h1>
+    <p id="sub" class="sub">♡ my shelf</p>
+    <div class="hrule"></div>
+  </header>
+  <main id="list"></main>
+  <div id="status" hidden></div>
+  <footer class="actions">
+    <label class="pill">+ add books<input id="file" type="file" multiple hidden></label>
+  </footer>
+</section>
+
+<section id="reader" class="view" hidden>
+  <div class="band"></div>
+  <div id="stage"><iframe id="frame" title="book" scrolling="no"></iframe></div>
+  <div id="foot"><span id="clock"></span><div class="hbar"><i id="fill"></i></div><span id="count"></span></div>
+
+  <div id="hud-top" class="hud" hidden>
+    <div class="hud-row"><button id="back" class="link">‹ shelf</button><button id="toc-open" class="link">≡ contents</button></div>
+    <div id="book-title" class="small"></div>
+    <div id="chapter" class="chapter"></div>
+  </div>
+  <div id="hud-bottom" class="hud" hidden>
+    <div id="where" class="where"></div>
+    <div class="label">size · spacing</div><div id="sizes" class="chips"></div>
+    <div class="label">theme</div><div id="themes" class="chips"></div>
+    <div class="label">type</div><div id="fonts" class="chips"></div>
+  </div>
+  <div id="toc" class="panel" hidden>
+    <div class="hud-row"><span class="label">contents</span><button id="toc-close" class="link">close ✕</button></div>
+    <div id="toc-list"></div>
+  </div>
+</section>
+
+<script src="lib.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
